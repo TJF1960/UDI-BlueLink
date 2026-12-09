@@ -1,0 +1,26 @@
+# Python dependencies
+lib/
+.local/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Credentials and local configuration
+.env
+.env.*
+secrets.json
+
+# Distribution archives
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
