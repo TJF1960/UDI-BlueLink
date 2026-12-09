@@ -1,0 +1,597 @@
+{
+  "editors": [
+    {
+      "id": "bl_lock",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "Unlocked",
+            "1": "Locked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_engine",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "Off",
+            "1": "Running"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_onoff",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "Off",
+            "1": "On"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_yesno",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "No",
+            "1": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_openclosed",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "Closed",
+            "1": "Open"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_warning",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "OK",
+            "1": "Warning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_percent",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "bl_distance",
+      "ranges": [
+        {
+          "uom": "116",
+          "min": 0,
+          "max": 2000000,
+          "step": 1,
+          "prec": 0
+        },
+        {
+          "uom": "83",
+          "min": 0,
+          "max": 3200000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "bl_age",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 0,
+          "max": 100000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "bl_lat",
+      "ranges": [
+        {
+          "uom": "14",
+          "min": -90,
+          "max": 90,
+          "prec": 6
+        },
+        {
+          "uom": "56",
+          "min": -90,
+          "max": 90,
+          "prec": 6
+        }
+      ]
+    },
+    {
+      "id": "bl_lon",
+      "ranges": [
+        {
+          "uom": "14",
+          "min": -180,
+          "max": 180,
+          "prec": 6
+        },
+        {
+          "uom": "56",
+          "min": -180,
+          "max": 180,
+          "prec": 6
+        }
+      ]
+    },
+    {
+      "id": "bl_cmdresult",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3,4,5,6",
+          "names": {
+            "0": "None",
+            "1": "Pending",
+            "2": "Success",
+            "3": "Failed",
+            "4": "Timeout",
+            "5": "Unknown",
+            "6": "Disabled"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_temp_f",
+      "ranges": [
+        {
+          "uom": "17",
+          "min": 62,
+          "max": 81,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "bl_duration",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "bl_otp_method",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "Email",
+            "1": "Text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_place",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3,255",
+          "names": {
+            "0": "Away",
+            "1": "Place 1",
+            "2": "Place 2",
+            "3": "Place 3",
+            "255": "Not Tracked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_address",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3,4,5,6,7",
+          "names": {
+            "0": "-",
+            "1": "-",
+            "2": "-",
+            "3": "-",
+            "4": "-",
+            "5": "-",
+            "6": "-",
+            "7": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_city",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3,4,5,6,7",
+          "names": {
+            "0": "-",
+            "1": "-",
+            "2": "-",
+            "3": "-",
+            "4": "-",
+            "5": "-",
+            "6": "-",
+            "7": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bl_state",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3,4,5,6,7",
+          "names": {
+            "0": "-",
+            "1": "-",
+            "2": "-",
+            "3": "-",
+            "4": "-",
+            "5": "-",
+            "6": "-",
+            "7": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ED_CONTROLLER_ST",
+      "ranges": [
+        {
+          "subset": "0,1",
+          "uom": "25",
+          "names": {
+            "0": "Not Connected",
+            "1": "Connected"
+          }
+        }
+      ]
+    }
+  ],
+  "nodedefs": [
+    {
+      "id": "controller",
+      "name": "Bluelink",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "ED_CONTROLLER_ST"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "DISCOVER",
+            "name": "Discover Vehicles",
+            "native": "false"
+          },
+          {
+            "id": "QUERY",
+            "name": "Query All",
+            "native": "true"
+          },
+          {
+            "id": "REFRESH",
+            "name": "Refresh (Cached)",
+            "native": "false"
+          },
+          {
+            "id": "FORCE_REFRESH",
+            "name": "Force Refresh From Car",
+            "native": "false"
+          },
+          {
+            "id": "SEND_OTP",
+            "name": "Send OTP Code",
+            "native": "false",
+            "parameters": [
+              {
+                "id": "",
+                "name": "Send code by",
+                "editor": "bl_otp_method",
+                "optional": false
+              }
+            ]
+          },
+          {
+            "id": "VERIFY_OTP",
+            "name": "Verify OTP Code",
+            "native": "false"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "vehicle",
+      "name": "Hyundai Vehicle",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Locked",
+          "editor": "bl_lock"
+        },
+        {
+          "id": "ENGINE",
+          "name": "Engine",
+          "editor": "bl_engine"
+        },
+        {
+          "id": "CLIMATE",
+          "name": "Climate Control",
+          "editor": "bl_onoff"
+        },
+        {
+          "id": "DEFROST",
+          "name": "Defrost",
+          "editor": "bl_onoff"
+        },
+        {
+          "id": "FUEL_LVL",
+          "name": "Fuel Level",
+          "editor": "bl_percent"
+        },
+        {
+          "id": "FUEL_LOW",
+          "name": "Low Fuel",
+          "editor": "bl_yesno"
+        },
+        {
+          "id": "FUEL_RANGE",
+          "name": "Fuel Range",
+          "editor": "bl_distance"
+        },
+        {
+          "id": "ODOMETER",
+          "name": "Odometer",
+          "editor": "bl_distance"
+        },
+        {
+          "id": "BATLVL",
+          "name": "12V Battery",
+          "editor": "bl_percent"
+        },
+        {
+          "id": "DOOR_FL",
+          "name": "Front Left Door",
+          "editor": "bl_openclosed"
+        },
+        {
+          "id": "DOOR_FR",
+          "name": "Front Right Door",
+          "editor": "bl_openclosed"
+        },
+        {
+          "id": "DOOR_RL",
+          "name": "Rear Left Door",
+          "editor": "bl_openclosed"
+        },
+        {
+          "id": "DOOR_RR",
+          "name": "Rear Right Door",
+          "editor": "bl_openclosed"
+        },
+        {
+          "id": "TRUNK",
+          "name": "Trunk",
+          "editor": "bl_openclosed"
+        },
+        {
+          "id": "HOOD",
+          "name": "Hood",
+          "editor": "bl_openclosed"
+        },
+        {
+          "id": "WINDOWS",
+          "name": "Any Window Open",
+          "editor": "bl_yesno"
+        },
+        {
+          "id": "TIRE_WARN",
+          "name": "Tire Pressure Warning",
+          "editor": "bl_warning"
+        },
+        {
+          "id": "WASHER_WARN",
+          "name": "Washer Fluid Warning",
+          "editor": "bl_warning"
+        },
+        {
+          "id": "BRAKE_WARN",
+          "name": "Brake Fluid Warning",
+          "editor": "bl_warning"
+        },
+        {
+          "id": "KEY_BATT_WARN",
+          "name": "Smart Key Battery Warning",
+          "editor": "bl_warning"
+        },
+        {
+          "id": "DATA_AGE",
+          "name": "Data Age",
+          "editor": "bl_age"
+        },
+        {
+          "id": "LATITUDE",
+          "name": "Latitude",
+          "editor": "bl_lat"
+        },
+        {
+          "id": "LONGITUDE",
+          "name": "Longitude",
+          "editor": "bl_lon"
+        },
+        {
+          "id": "CMD_RESULT",
+          "name": "Last Command Result",
+          "editor": "bl_cmdresult"
+        },
+        {
+          "id": "ADDRESS",
+          "name": "Street Address",
+          "editor": "bl_address"
+        },
+        {
+          "id": "CITY",
+          "name": "City",
+          "editor": "bl_city"
+        },
+        {
+          "id": "STATE",
+          "name": "State",
+          "editor": "bl_state"
+        },
+        {
+          "id": "PLACE",
+          "name": "Current Place",
+          "editor": "bl_place"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "LOCK",
+            "name": "Lock",
+            "native": "false"
+          },
+          {
+            "id": "UNLOCK",
+            "name": "Unlock",
+            "native": "false"
+          },
+          {
+            "id": "CLIMATE_START",
+            "name": "Start Climate",
+            "native": "false",
+            "parameters": [
+              {
+                "id": "TEMP",
+                "name": "Temperature",
+                "editor": "bl_temp_f",
+                "optional": true
+              },
+              {
+                "id": "DUR",
+                "name": "Duration",
+                "editor": "bl_duration",
+                "optional": true
+              },
+              {
+                "id": "DEFROST",
+                "name": "Defrost",
+                "editor": "bl_yesno",
+                "optional": true
+              },
+              {
+                "id": "HEAT",
+                "name": "Steering Wheel and Rear Window Heat",
+                "editor": "bl_yesno",
+                "optional": true
+              }
+            ]
+          },
+          {
+            "id": "CLIMATE_STOP",
+            "name": "Stop Climate",
+            "native": "false"
+          },
+          {
+            "id": "HAZARD",
+            "name": "Hazard Lights",
+            "native": "false"
+          },
+          {
+            "id": "HORN",
+            "name": "Horn and Lights",
+            "native": "false"
+          },
+          {
+            "id": "CHARGE_START",
+            "name": "Start Charge",
+            "native": "false"
+          },
+          {
+            "id": "CHARGE_STOP",
+            "name": "Stop Charge",
+            "native": "false"
+          },
+          {
+            "id": "REFRESH",
+            "name": "Refresh (Cached)",
+            "native": "false"
+          },
+          {
+            "id": "FORCE_REFRESH",
+            "name": "Force Refresh From Car",
+            "native": "false"
+          },
+          {
+            "id": "QUERY",
+            "name": "Query",
+            "native": "true"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    }
+  ],
+  "linkdefs": []
+}

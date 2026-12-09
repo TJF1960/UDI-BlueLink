@@ -1,0 +1,19 @@
+{
+  "name": "Bluelink",
+  "status": "active",
+  "developer": "oztronix@comcast.net",
+  "author": "TJF1960",
+  "purchaseOptions": [],
+  "type": "python3",
+  "executable": "launcher.py",
+  "runAs": "admin",
+  "install": "install.sh",
+  "desc": "Hyundai Bluelink (USA) for eisy/IoX: one node per vehicle on the account, each nameable in the plugin settings. Vehicle status (lock, doors, fuel, range, odometer, location, warnings) and optional remote commands (lock/unlock, remote start climate, hazard lights, horn; charge for EVs), each switched on in the plugin settings. Optional street address and named places (Home/Work/Cabin) added to the vehicle node. The short poll reads Hyundai's cached data (recommended 15 minutes); the long poll forces a refresh from the car (recommended 4 hours).",
+  "customParams": "{\"email\": \"\", \"password\": \"\", \"pin\": \"\", \"otp_code\": \"\", \"all_commands\": \"No\", \"cmd_lock\": \"No\", \"cmd_unlock\": \"No\", \"cmd_climate_start\": \"No\", \"cmd_climate_stop\": \"No\", \"cmd_hazard\": \"No\", \"cmd_horn\": \"No\", \"geocode\": \"No\", \"places\": \"No\", \"radius_unit\": \"Meters\", \"place_radius\": \"150\", \"place1_name\": \"\", \"place1_lat\": \"\", \"place1_lon\": \"\", \"place2_name\": \"\", \"place2_lat\": \"\", \"place2_lon\": \"\", \"place3_name\": \"\", \"place3_lat\": \"\", \"place3_lon\": \"\"}",
+  "discover": true,
+  "isyAccess": false,
+  "requireEisyui": false,
+  "shortPoll": 900,
+  "longPoll": 14400,
+  "nsid": "f50189d0-0362-450d-9102-3e2193b2059e"
+}
